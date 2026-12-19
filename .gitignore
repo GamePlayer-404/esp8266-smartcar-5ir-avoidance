@@ -1,0 +1,26 @@
+# Build & temporary artifacts
+build/
+out/
+*.elf
+*.map
+*.o
+*.d
+*.tmp
+*.log
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Exclude personal presentations, videos & third-party binaries by default
+*.mp4
+*.mov
+*.avi
+*.pptx
+*.docx
+*.apk
+*.exe
+*.zip
