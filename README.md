@@ -3,7 +3,7 @@
 ![Platform](https://img.shields.io/badge/Platform-ESP8266%20NodeMCU-0F294A?style=flat-square)
 ![Framework](https://img.shields.io/badge/Framework-Arduino%20ESP8266%203.1.2-1D63ED?style=flat-square)
 ![Control](https://img.shields.io/badge/Control-Web%20UI%20%2B%20Blinker-0891B2?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-059669?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT--NC-059669?style=flat-square)
 
 一套基于 **ESP8266 NodeMCU (ESP-12E)** + **L298N 四驱差速底盘** + **五路红外循迹板** + **HC-SR04P 超声波模块** 的完整开源固件，融合了**五路加权平滑循迹、超声波防抖有限状态机避障、四档独立解耦 PWM 调速与偏航微调、响应式手机网页控制台、点灯科技 (Blinker) 兼容与高可靠一键重配网**，所有关键参数通过 **LittleFS + CRC32** 断电永久保存。
 
@@ -144,4 +144,4 @@ esp8266-smartcar-5ir-avoidance/
 
 ## 开源协议
 
-本项目基于 [MIT License](LICENSE) 开源，欢迎学习、二次开发与 PR 改进。
+本项目基于 [MIT-NC License](LICENSE) 开源，欢迎学习、二次开发与 PR 改进。
